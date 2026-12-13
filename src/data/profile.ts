@@ -15,8 +15,8 @@ export type Profile = {
 // TODO: 아래 값은 화면 확인용 더미 데이터입니다. 실제 내용으로 교체하세요.
 export const profile: Profile = {
   name: "김우현",
-  bio: "세상을 밝히는 혁신가",
-  image: "/profile.svg",
+  bio: "AI 인재| 요즘 클로드 코드에 관심이 많아요",
+  image: "https://placehold.co/150x150/orange/white",
   links: [
     { id: "github", title: "GitHub", url: "https://github.com" },
     { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com" },
