@@ -16,10 +16,11 @@ export type Profile = {
 export const profile: Profile = {
   name: "김우현",
   bio: "AI 인재| 요즘 클로드 코드에 관심이 많아요",
-  image: "https://placehold.co/150x150/orange/white",
+  image: "/profile.jpg",
   links: [
-    { id: "github", title: "GitHub", url: "https://github.com" },
-    { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com" },
-    { id: "blog", title: "Blog", url: "https://example.com/blog" },
+    { id: "github", title: "💻 깃허브", url: "https://github.com/wh23kim" },
+    { id: "blog", title: "📗 블로그", url: "https://blog.naver.com/woohyunkim_" },
+    { id: "email", title: "✉️ 이메일", url: "mailto:wh23.kim@gmail.com" },
+    { id: "instagram", title: "📸 인스타그램", url: "https://www.instagram.com/w._.h109/" },
   ],
 };
