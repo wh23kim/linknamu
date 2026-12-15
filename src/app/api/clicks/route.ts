@@ -23,7 +23,7 @@ export async function POST(request: Request) {
 
   const clicks = await getClicksCollection();
   if (!clicks) {
-    return NextResponse.json({ error: "MONGODB_URI가 설정되지 않음" }, { status: 503 });
+    return NextResponse.json({ error: "MONGO_URI가 설정되지 않음" }, { status: 503 });
   }
   await clicks.updateOne({ _id: linkId }, { $inc: { count: 1 } }, { upsert: true });
   return NextResponse.json({ ok: true });

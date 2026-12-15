@@ -1,6 +1,6 @@
 import { MongoClient } from "mongodb";
 
-const uri = process.env.MONGODB_URI;
+const uri = process.env.MONGO_URI;
 const dbName = process.env.MONGODB_DB ?? "linknamu";
 
 declare global {
@@ -9,7 +9,7 @@ declare global {
   var _mongoClientPromise: Promise<MongoClient> | undefined;
 }
 
-/** MONGODB_URI가 없으면 null을 돌려주어, DB 없이도 페이지는 동작하게 합니다. */
+/** MONGO_URI가 없으면 null을 돌려주어, DB 없이도 페이지는 동작하게 합니다. */
 export async function getClicksCollection() {
   if (!uri) return null;
   if (!global._mongoClientPromise) {
